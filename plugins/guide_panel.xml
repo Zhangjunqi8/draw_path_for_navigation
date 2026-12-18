@@ -1,0 +1,10 @@
+<library path="draw_path_panel">
+  <class
+      name="draw_path/PathEditorPanel"
+      type="draw_path::PathEditorPanel"
+      base_class_type="rviz_common::Panel">
+    <description>
+      Save, load, activate, and clear hand-drawn reference paths.
+    </description>
+  </class>
+</library>

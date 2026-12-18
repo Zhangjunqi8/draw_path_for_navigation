@@ -1,0 +1,6 @@
+string frame_id
+geometry_msgs/Point[] points
+---
+bool success
+uint32 point_count
+string message

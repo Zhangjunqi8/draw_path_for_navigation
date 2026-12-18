@@ -1,0 +1,16 @@
+# CMake/colcon outputs
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editors and local runtime files
+.vscode/
+.idea/
+*.log
+*.swp
+*~

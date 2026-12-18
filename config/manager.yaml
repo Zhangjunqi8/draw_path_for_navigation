@@ -1,0 +1,8 @@
+draw_path_manager:
+  ros__parameters:
+    map_frame: map
+    storage_path: "~/.ros/draw_path/guides.yaml"
+    minimum_sample_spacing: 0.05
+    minimum_length: 0.20
+    maximum_length: 1000.0
+    maximum_points: 10000

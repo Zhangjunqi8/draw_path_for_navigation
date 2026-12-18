@@ -1,0 +1,5 @@
+string id
+---
+bool success
+uint32 point_count
+string message

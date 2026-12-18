@@ -1,0 +1,10 @@
+<library path="draw_path_tool">
+  <class
+      name="draw_path/HandDrawnPathTool"
+      type="draw_path::HandDrawnPathTool"
+      base_class_type="rviz_common::Tool">
+    <description>
+      Hold the left mouse button and drag in RViz to draw a reference path.
+    </description>
+  </class>
+</library>
