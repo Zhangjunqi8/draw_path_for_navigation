@@ -1,0 +1,13 @@
+# Copy this under planner_server.ros__parameters in the Nav2 parameter file.
+planner_server:
+  ros__parameters:
+    planner_plugins: ["GridBased"]
+    GridBased:
+      plugin: "draw_path/GuidedGlobalPlanner"
+      goal_tolerance: 0.30
+      maximum_start_connection: 0.75
+      resample_spacing: 0.05
+      # Nav2 values: 253 is inscribed collision, 254 is lethal, 255 is unknown.
+      maximum_allowed_cost: 252
+      check_costmap: true
+      route_topic: "/draw_path/active_route"

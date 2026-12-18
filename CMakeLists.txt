@@ -46,7 +46,7 @@ pluginlib_export_plugin_description_file(
   rviz_common plugins/guide_panel.xml)
 
 set(DRAW_PATH_WITH_NAV2 OFF)
-if(FALSE)
+if(nav2_core_FOUND AND nav2_costmap_2d_FOUND AND nav2_util_FOUND)
   set(DRAW_PATH_WITH_NAV2 ON)
   pluginlib_export_plugin_description_file(
     nav2_core plugins/nav2_planner.xml)
@@ -144,6 +144,11 @@ install(DIRECTORY include/ DESTINATION include)
 install(DIRECTORY
   launch rviz config
   DESTINATION share/${PROJECT_NAME}
+)
+install(PROGRAMS
+  test/nav2_sim_integration.py
+  test/manager_services_smoke.py
+  DESTINATION share/${PROJECT_NAME}/test
 )
 
 if(BUILD_TESTING)

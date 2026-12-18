@@ -1,0 +1,10 @@
+<library path="draw_path_planner">
+  <class
+      name="draw_path/GuidedGlobalPlanner"
+      type="draw_path::GuidedGlobalPlanner"
+      base_class_type="nav2_core::GlobalPlanner">
+    <description>
+      Checks and resamples the active hand-drawn reference route for Nav2.
+    </description>
+  </class>
+</library>
